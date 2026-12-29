@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/crystianostering/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-crystianostering-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:crystianocsso2@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-crystianocsso2@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://github.com/AlbinoNego/CSS-Curriculum"><img alt="Currículo online" src="https://img.shields.io/badge/Currículo%20online-ver%20código-2ea44f?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/AlbinoNego/CSS-Curriculum"><img alt="Currículo online" src="[https://img.shields.io/badge/Currículo%20online-ver%20código-2ea44f?style=for-the-badge](https://crys-curriculum.pages.dev/)&logo=github&logoColor=white"></a>
 </p>
 
 ---
